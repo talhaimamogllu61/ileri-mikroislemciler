@@ -1,0 +1,12 @@
+# Code Composer Studio
+Debug/
+Release/
+.launches/
+.metadata/
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
